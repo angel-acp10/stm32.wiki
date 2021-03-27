@@ -59,6 +59,14 @@ All the compiler output options can be found in section [3.2 Options Controlling
 
     Place output in file file. This applies to whatever sort of output is being produced, whether it be an executable file, an object file, an assembler file or preprocessed C code. 
 
+## "C" std option
+The desired "C" language standard can be selected with this option ([3.4 Options Controlling C Dialect](https://gcc.gnu.org/onlinedocs/gcc/C-Dialect-Options.html)):
+
+* -std=
+
+    Determine the language standard. See Language Standards Supported by GCC, for details of these standard versions. This option is currently only supported when compiling C or C++. 
+
+
 ## Machine-Dependent Options (ARM)
 
 All the compiler machine dependant options can be found in section [3.18.5 ARM Options](https://gcc.gnu.org/onlinedocs/gcc-9.3.0/gcc/ARM-Options.html#ARM-Options) of the GCC compiler. Some important options are attached below:

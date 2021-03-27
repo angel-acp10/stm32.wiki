@@ -61,10 +61,36 @@ Same as the previous command, but it will disassemble all sections.
 * arm-none-eabi-objdump -s main.o
 
 ```
-Will display the contents of all the sections of main.o.
+Will display the contents of all the sections of main.o. Code will operate over some data.
 ```
 
 # Code and data of a program
+A program is a collection of code and data. The possible sections of a program are listed below:
+
+* .data
+
+    Contains initialized data. (RAM)
+
+* .rodata
+
+    Read only data, that is data which is constant. (ROM)
+
+* .bss
+
+    Contains data which is initialized. (RAM)
+
+* .text
+
+    Contains the instructions of the program. (ROM)
+
+* user defined sections
+
+    It can be on both, read only memory or RAM, depends on the user intention. (ROM or RAM)
+
+* some special sections
+
+    Special sections created by the compiler. (ROM)
+
 
 # Different data and sections of a program
 

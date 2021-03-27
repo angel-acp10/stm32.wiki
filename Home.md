@@ -1,3 +1,1 @@
-Welcome to the stm32 wiki!
-
-Toolchain installation
+This wiki contains notes taken from the Udemy courses series of https://www.udemy.com/user/kiran-nayak-2/

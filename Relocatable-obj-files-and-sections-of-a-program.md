@@ -91,6 +91,17 @@ A program is a collection of code and data. The possible sections of a program a
 
     Special sections created by the compiler. (ROM)
 
+## Linker and locator
+
+Linker: Merges similar sections of different object files and resolves all symbols of different object files.
+
+Locator (part of linker): takes the help of a linker script to understand how you wish to merge different sections and assigns mentioned addresses to different sections.
+
+The .data section contains the global and static variables that are initialized. They are stored in ROM with their initial values and during the process called "C" start-up code, the ROM contents of .data are copied into RAM. 
+This is not done with global and static uninitialized variables, because there is no initial value to be stored in ROM. Therefore these variables are directly created in the .bss section of RAM.
+In order to copy .data into RAM, we need the start and end addresses of the sections to be copied as well as the destination addresses.
+![image](https://user-images.githubusercontent.com/60840458/112747252-61a4af00-8fb4-11eb-8fd8-0575497b2d3b.png)
+
 
 # Different data and sections of a program
 
@@ -106,4 +117,3 @@ A program is a collection of code and data. The possible sections of a program a
 | Local static uninitialized  | ----      | RAM        | .bss    | Startup code reserves space for this data in RAM and initializes to zero |
 | All global const            | FLASH     | ----       | .rodata |                                                                          |
 | All local const             | ----      | STACK(RAM) | ----    | Treated as locals                                                        |
-
